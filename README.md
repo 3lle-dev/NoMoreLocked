@@ -9,7 +9,7 @@ You can grab it and integrate it into your own projects.
 
 ## Demo👀
 
-https://youtu.be/1OHCafosyZs
+https://youtu.be/nDtdnOtFfp4
 
 ## Why Discord❓
 
@@ -19,18 +19,18 @@ Honestly? Because it’s kinda cool. Plus, Discord is rarely blocked in corporat
 
 - Extracts encrypted passwords from the browser’s SQLite database.
 
-- Dump them using a Discord webhook.
+- Sends them to Discord using a webhook.
 
-- Decrypts them using a python module.
+- Decrypts them using a Python module.
 
 
 ## Updates🤖
 
-- The code has been updated, now the functions are more modular and defined so it's easier to read and copy the interested parts.
+- The code has been updated, now the functions are more modular and defined so it's easier to read and reuse the parts you need.
 
-- Now on Discord is uploaded a file contained URLs, encrypted passwords and usernames in a json format, for a cleaner work.
+- The tool now uploads to Discord a JSON file containing URLs, usernames and encrypted passwords, which keeps the output cleaner.
 
-- I've written in python a module to decrypt the passwords you have dumped on Discord.
+- I've written a Python module to decrypt the passwords in that file.
 
 ## Disclaimer🚨
 
